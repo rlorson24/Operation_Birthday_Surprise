@@ -1,0 +1,142 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #fce3ec, #f8cdda);
+    overflow: hidden;
+}
+
+.center-screen {
+    display: none;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+}
+
+.active {
+    display: flex;
+}
+
+.frame {
+    background: white;
+    padding: 30px;
+    border-radius: 25px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+    max-width: 400px;
+    width: 100%;
+}
+
+input {
+    padding: 10px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+    width: 80%;
+}
+
+button {
+    margin-top: 15px;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 30px;
+    background: #d63384;
+    color: white;
+    cursor: pointer;
+}
+
+/* SLIDER */
+.slider {
+    display: none;
+    flex-direction: row;
+    width: 100%;
+    height: 100vh;
+    transition: transform 0.6s ease-in-out;
+}
+
+.screen {
+    width: 100vw;
+    flex-shrink: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.screen-video {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 20px;
+}
+
+/* PROGRESS */
+.progress-container {
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    right: 10px;
+    display: flex;
+    gap: 5px;
+    z-index: 10;
+}
+
+.progress-bar {
+    flex: 1;
+    height: 4px;
+    background: rgba(255,255,255,0.4);
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    width: 0%;
+    background: white;
+}
+
+/* SWIPE HINT */
+.swipe-hint {
+    position: fixed;
+    bottom: 20px;
+    width: 100%;
+    text-align: center;
+    font-size: 14px;
+    opacity: 0.6;
+    animation: hintMove 1.5s infinite;
+}
+
+@keyframes hintMove {
+    0% { transform: translateX(0); }
+    50% { transform: translateX(8px); }
+    100% { transform: translateX(0); }
+}
+
+/* HEARTS */
+.hearts::before {
+    content: "💖 💕 💗 💞 💓";
+    position: fixed;
+    top: -50px;
+    left: 0;
+    width: 100%;
+    animation: fall 12s linear infinite;
+}
+
+@keyframes fall {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(120vh); }
+}
+
+/* GLITTER CURSOR */
+.cursor {
+    position: fixed;
+    width: 8px;
+    height: 8px;
+    background: hotpink;
+    border-radius: 50%;
+    pointer-events: none;
+    box-shadow: 0 0 20px pink;
+}
+
+/* MOBILE */
+@media (max-width:600px){
+    .frame { padding:20px; }
+}

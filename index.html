@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Level 27: Ilma 👑</title>
+
+<link rel="stylesheet" href="style.css">
+
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+<script defer src="script.js"></script>
+</head>
+
+<body>
+
+<audio id="bgMusic" src="music.mp3" loop></audio>
+
+<div class="cursor"></div>
+<div class="hearts"></div>
+
+<!-- LOADING -->
+<div id="loadingScreen" class="center-screen active">
+    <h1>Booting Main Character Energy ✨</h1>
+</div>
+
+<!-- PASSWORD -->
+<div id="passwordScreen" class="center-screen">
+    <div class="frame">
+        <h2>🔐 Enter Secret Code</h2>
+        <p>(Hint: your iconic inside joke)</p>
+        <input type="password" id="passwordInput">
+        <button onclick="checkPassword()">Unlock 💖</button>
+    </div>
+</div>
+
+<!-- PROGRESS BARS -->
+<div class="progress-container" id="progressContainer"></div>
+
+<!-- SWIPE HINT -->
+<div class="swipe-hint">← Swipe or Tap →</div>
+
+<!-- SLIDER -->
+<div id="mainContent" class="slider"></div>
+
+</body>
+</html>
